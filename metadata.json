@@ -1,0 +1,5 @@
+{
+  "name": "InvoiceGen — Professional Invoice Generator",
+  "description": "A fully functional, glassmorphism-styled invoice generator with PDF export, WhatsApp sharing, and multi-language support (English/Urdu).",
+  "requestFramePermissions": []
+}
